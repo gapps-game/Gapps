@@ -15,7 +15,7 @@
 | اپ | برای چه سرویسی | نسخه | دانلود |
 |---|---|---|---|
 | **Game VPN** | وایرگارد | 1.1.0 | [GameVPN.apk](https://gapps-game.github.io/Gapps/GameVPN.apk) |
-| **Game DNS** | DNS گیمینگ | 1.3.0 | [GameDNS.apk](https://gapps-game.github.io/Gapps/GameDNS.apk) |
+| **Game DNS** | DNS گیمینگ | 1.3.1 | [GameDNS.apk](https://gapps-game.github.io/Gapps/GameDNS.apk) |
 
 ## نصب
 
