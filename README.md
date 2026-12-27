@@ -12,10 +12,10 @@
 
 <div dir="rtl">
 
-| اپ | برای چه سرویسی | لینک تو | نسخه | دانلود |
-|---|---|---|---|---|
-| **Game VPN** | وایرگارد | <code dir="ltr">/sub/</code> دارد | 1.0.0 | [GameVPN.apk](https://gapps-game.github.io/Gapps/GameVPN.apk) |
-| **Game DNS** | DNS گیمینگ | <code dir="ltr">/u/</code> دارد | 1.2.1 | [GameDNS.apk](https://gapps-game.github.io/Gapps/GameDNS.apk) |
+| اپ | برای چه سرویسی | نسخه | دانلود |
+|---|---|---|---|
+| **Game VPN** | وایرگارد | 1.0.0 | [GameVPN.apk](https://gapps-game.github.io/Gapps/GameVPN.apk) |
+| **Game DNS** | DNS گیمینگ | 1.2.1 | [GameDNS.apk](https://gapps-game.github.io/Gapps/GameDNS.apk) |
 
 ## نصب
 

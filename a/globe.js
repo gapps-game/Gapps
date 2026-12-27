@@ -12,7 +12,7 @@ const L=[[0,1],[0,2],[1,2],[0,5],[2,3],[2,4],[5,6],[6,7],[7,15],[15,8],[7,9],[3,
  return{p,own:n<3,o:(n*.37)%1,s:.16+.1*((n*7)%5)/5}});
 const stars=[];let ball=null,ease=1,skip=0,W=0,H=0,cx=0,cy=0,r=0,k=1,light=false,rot=-30,last=0,t=0;
 function size(){W=env.w;H=env.h;light=env.light;ball=null;k=Math.min(env.dpr,W<821?2:1.5)*ease;const w=Math.round(W*k),h=Math.round(H*k);if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h}if(stars.w==W&&Math.abs(stars.h-H)<120)return;stars.w=W;stars.h=H;
- if(W<821){cx=W*.5;cy=175;r=Math.min(W*.56,300)}else{cx=W*.44;cy=Math.min(H*.52,430);r=Math.min(W*.31,H*.5,440)}
+ if(W<821){cx=W*.5;cy=175;r=Math.min(W*.56,300)}else{cx=W*.44;cy=H*.52;r=Math.min(W*.33,H*.5)}
  stars.length=0;const n=W<821?22:46;for(let i=0;i<n;i++)stars.push([Math.random()*W,Math.random()*H,(Math.random()-.5)*14,(Math.random()-.5)*14])}
 const T=20*R,ct=Math.cos(T),st=Math.sin(T);let ca=1,sa=0;
 const P=q=>{const x=q[0]*ca+q[2]*sa,z=q[2]*ca-q[0]*sa;return[cx+x*r,cy-(q[1]*ct-z*st)*r,z*ct+q[1]*st]};
